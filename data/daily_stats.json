@@ -53781,122 +53781,70 @@
     }
   },
   "2026-12-17": {
-    "2399830": {
-      "peak_ccu": 0,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 59489,
+    "1203620": {
+      "peak_ccu": 8150,
+      "peak_ccu_hour_utc": 6,
+      "peak_twitch_viewers": 956,
       "peak_twitch_hour_utc": 0,
       "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
+        "code": "NA_W",
+        "label": "🇺🇸 Amérique Ouest",
         "emoji": "🇺🇸",
-        "confidence": "medium"
+        "confidence": "high"
       },
-      "samples": 1
-    },
-    "346110": {
-      "peak_ccu": 8976,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 93,
-      "peak_twitch_hour_utc": 0,
-      "region": {
-        "code": "MIXED",
-        "label": "🇺🇸 Amérique Est / Amérique Latine",
-        "emoji": "🇺🇸🌎",
-        "confidence": "low"
-      },
-      "samples": 1
-    },
-    "252490": {
-      "peak_ccu": 0,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 2134,
-      "peak_twitch_hour_utc": 0,
-      "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
-        "emoji": "🇺🇸",
-        "confidence": "medium"
-      },
-      "samples": 1
-    },
-    "892970": {
-      "peak_ccu": 19803,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 3108,
-      "peak_twitch_hour_utc": 0,
-      "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
-        "emoji": "🇺🇸",
-        "confidence": "medium"
-      },
-      "samples": 1
-    },
-    "440900": {
-      "peak_ccu": 5017,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 46,
-      "peak_twitch_hour_utc": 0,
-      "region": {
-        "code": "MIXED",
-        "label": "🇺🇸 Amérique Est / Amérique Latine",
-        "emoji": "🇺🇸🌎",
-        "confidence": "low"
-      },
-      "samples": 1
-    },
-    "1623730": {
-      "peak_ccu": 0,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 798,
-      "peak_twitch_hour_utc": 0,
-      "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
-        "emoji": "🇺🇸",
-        "confidence": "medium"
-      },
-      "samples": 1
-    },
-    "2139460": {
-      "peak_ccu": 0,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 1422,
-      "peak_twitch_hour_utc": 0,
-      "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
-        "emoji": "🇺🇸",
-        "confidence": "medium"
-      },
-      "samples": 1
+      "samples": 2
     },
     "1172710": {
       "peak_ccu": 7992,
       "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 422,
-      "peak_twitch_hour_utc": 0,
+      "peak_twitch_viewers": 450,
+      "peak_twitch_hour_utc": 6,
       "region": {
         "code": "NA_E",
         "label": "🇺🇸 Amérique Est",
         "emoji": "🇺🇸",
         "confidence": "medium"
       },
-      "samples": 1
+      "samples": 2
     },
-    "1203620": {
-      "peak_ccu": 0,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 956,
+    "1623730": {
+      "peak_ccu": 39839,
+      "peak_ccu_hour_utc": 6,
+      "peak_twitch_viewers": 798,
       "peak_twitch_hour_utc": 0,
       "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
+        "code": "NA_W",
+        "label": "🇺🇸 Amérique Ouest",
         "emoji": "🇺🇸",
-        "confidence": "medium"
+        "confidence": "high"
       },
-      "samples": 1
+      "samples": 2
+    },
+    "2139460": {
+      "peak_ccu": 9464,
+      "peak_ccu_hour_utc": 6,
+      "peak_twitch_viewers": 2561,
+      "peak_twitch_hour_utc": 6,
+      "region": {
+        "code": "NA_W",
+        "label": "🇺🇸 Amérique Ouest",
+        "emoji": "🇺🇸",
+        "confidence": "high"
+      },
+      "samples": 2
+    },
+    "252490": {
+      "peak_ccu": 44388,
+      "peak_ccu_hour_utc": 6,
+      "peak_twitch_viewers": 2134,
+      "peak_twitch_hour_utc": 0,
+      "region": {
+        "code": "NA_W",
+        "label": "🇺🇸 Amérique Ouest",
+        "emoji": "🇺🇸",
+        "confidence": "high"
+      },
+      "samples": 2
     },
     "221100": {
       "peak_ccu": 25989,
@@ -53909,20 +53857,20 @@
         "emoji": "🇺🇸",
         "confidence": "medium"
       },
-      "samples": 1
+      "samples": 2
     },
-    "2646460": {
-      "peak_ccu": 851,
+    "1604030": {
+      "peak_ccu": 1648,
       "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 1,
-      "peak_twitch_hour_utc": 0,
+      "peak_twitch_viewers": 87,
+      "peak_twitch_hour_utc": 6,
       "region": {
         "code": "NA_E",
         "label": "🇺🇸 Amérique Est",
         "emoji": "🇺🇸",
         "confidence": "medium"
       },
-      "samples": 1
+      "samples": 2
     },
     "108600": {
       "peak_ccu": 29712,
@@ -53935,33 +53883,20 @@
         "emoji": "🇺🇸",
         "confidence": "medium"
       },
-      "samples": 1
-    },
-    "1604030": {
-      "peak_ccu": 1648,
-      "peak_ccu_hour_utc": 0,
-      "peak_twitch_viewers": 61,
-      "peak_twitch_hour_utc": 0,
-      "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
-        "emoji": "🇺🇸",
-        "confidence": "medium"
-      },
-      "samples": 1
+      "samples": 2
     },
     "1371580": {
-      "peak_ccu": 313,
-      "peak_ccu_hour_utc": 0,
+      "peak_ccu": 334,
+      "peak_ccu_hour_utc": 6,
       "peak_twitch_viewers": 0,
       "peak_twitch_hour_utc": 0,
       "region": {
-        "code": "NA_E",
-        "label": "🇺🇸 Amérique Est",
-        "emoji": "🇺🇸",
-        "confidence": "medium"
+        "code": "MIXED",
+        "label": "🇺🇸 Amérique Ouest / Océanie",
+        "emoji": "🇺🇸🇦🇺",
+        "confidence": "low"
       },
-      "samples": 1
+      "samples": 2
     },
     "251570": {
       "peak_ccu": 13509,
@@ -53974,7 +53909,72 @@
         "emoji": "🇺🇸",
         "confidence": "medium"
       },
-      "samples": 1
+      "samples": 2
+    },
+    "2399830": {
+      "peak_ccu": 20097,
+      "peak_ccu_hour_utc": 6,
+      "peak_twitch_viewers": 59489,
+      "peak_twitch_hour_utc": 0,
+      "region": {
+        "code": "MIXED",
+        "label": "🇺🇸 Amérique Ouest / Océanie",
+        "emoji": "🇺🇸🇦🇺",
+        "confidence": "low"
+      },
+      "samples": 2
+    },
+    "892970": {
+      "peak_ccu": 19803,
+      "peak_ccu_hour_utc": 0,
+      "peak_twitch_viewers": 3108,
+      "peak_twitch_hour_utc": 0,
+      "region": {
+        "code": "NA_E",
+        "label": "🇺🇸 Amérique Est",
+        "emoji": "🇺🇸",
+        "confidence": "medium"
+      },
+      "samples": 2
+    },
+    "2646460": {
+      "peak_ccu": 851,
+      "peak_ccu_hour_utc": 0,
+      "peak_twitch_viewers": 46,
+      "peak_twitch_hour_utc": 6,
+      "region": {
+        "code": "NA_E",
+        "label": "🇺🇸 Amérique Est",
+        "emoji": "🇺🇸",
+        "confidence": "medium"
+      },
+      "samples": 2
+    },
+    "440900": {
+      "peak_ccu": 5017,
+      "peak_ccu_hour_utc": 0,
+      "peak_twitch_viewers": 46,
+      "peak_twitch_hour_utc": 0,
+      "region": {
+        "code": "MIXED",
+        "label": "🇺🇸 Amérique Est / Amérique Latine",
+        "emoji": "🇺🇸🌎",
+        "confidence": "low"
+      },
+      "samples": 2
+    },
+    "346110": {
+      "peak_ccu": 9067,
+      "peak_ccu_hour_utc": 6,
+      "peak_twitch_viewers": 93,
+      "peak_twitch_hour_utc": 0,
+      "region": {
+        "code": "NA_W",
+        "label": "🇺🇸 Amérique Ouest",
+        "emoji": "🇺🇸",
+        "confidence": "medium"
+      },
+      "samples": 2
     }
   }
 }
